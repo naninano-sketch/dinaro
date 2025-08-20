@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>🏦 بوابة الدفع | التحويل البنكي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="container">
+    <h1>🏦 التحويلات البنكية</h1>
+
+    <div class="card">
+      <h2>💳 BaridiMob</h2>
+      <p>رقم: <span class="wallet">00799999004148682155</span>
+      <button onclick="copyText('00799999004148682155')">📋 نسخ</button></p>
+    </div>
+
+    <div class="card">
+      <h2>💳 CCP</h2>
+      <p>رقم: <span class="wallet">0041486821</span> | المفتاح: <span class="wallet">55</span>
+      <button onclick="copyText('0041486821 clé 55')">📋 نسخ</button></p>
+      <p>👤 الاسم: <strong>Marouane khoudi</strong> | 📍 ولاية: <strong>Boumerdas</strong></p>
+    </div>
+
+    <nav>
+      <a href="index.html">💳 العملات الرقمية</a>
+      <a href="index3.html">📞 الدعم</a>
+      <a href="index4.html">💲 الأسعار</a>
+    </nav>
+  </div>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text);
+      alert("✅ تم نسخ: " + text);
+    }
+  </script>
+</body>
+</html>

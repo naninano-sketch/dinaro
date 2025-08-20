@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>💳 بوابة الدفع | العملات الرقمية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="container">
+    <h1>🚀 بوابة الدفع - العملات الرقمية</h1>
+    <p>اختر طريقة الدفع بالعملات الرقمية:</p>
+
+    <div class="card">
+      <h2>🟢 USDT (BEP20)</h2>
+      <p>العنوان: <span class="wallet">0x53247Fe61B3Ed9Dcf0E8732934aE3F92485Ca1ea</span>
+      <button onclick="copyText('0x53247Fe61B3Ed9Dcf0E8732934aE3F92485Ca1ea')">📋 نسخ</button></p>
+    </div>
+
+    <div class="card">
+      <h2>🟢 USDT (TRC20)</h2>
+      <p>العنوان: <span class="wallet">TCLRxa9xaAbe2QqigXpkoPxvVXW7eso3hE</span>
+      <button onclick="copyText('TCLRxa9xaAbe2QqigXpkoPxvVXW7eso3hE')">📋 نسخ</button></p>
+    </div>
+
+    <div class="card">
+      <h2>🟢 USDT (ERC20)</h2>
+      <p>العنوان: <span class="wallet">0x53247Fe61B3Ed9Dcf0E8732934aE3F92485Ca1ea</span>
+      <button onclick="copyText('0x53247Fe61B3Ed9Dcf0E8732934aE3F92485Ca1ea')">📋 نسخ</button></p>
+    </div>
+
+    <div class="card">
+      <h2>🟠 Bitcoin (BTC)</h2>
+      <p>العنوان: <span class="wallet">19GZaakrh3prd7Vj6U2g1LfP943zvvHymF</span>
+      <button onclick="copyText('19GZaakrh3prd7Vj6U2g1LfP943zvvHymF')">📋 نسخ</button></p>
+    </div>
+
+    <div class="card">
+      <h2>💠 منصة Binance</h2>
+      <p>ID: <span class="wallet">1131787436</span>
+      <button onclick="copyText('1131787436')">📋 نسخ</button></p>
+    </div>
+
+    <div class="card">
+      <h2>💠 منصة Redotpay</h2>
+      <p>ID: <span class="wallet">1436519085</span>
+      <button onclick="copyText('1436519085')">📋 نسخ</button></p>
+    </div>
+
+    <nav>
+      <a href="index2.html">🏦 التحويل البنكي</a>
+      <a href="index3.html">📞 الدعم</a>
+      <a href="index4.html">💲 الأسعار</a>
+    </nav>
+  </div>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text);
+      alert("✅ تم نسخ: " + text);
+    }
+  </script>
+</body>
+</html>
